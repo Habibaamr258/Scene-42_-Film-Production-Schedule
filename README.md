@@ -1,8 +1,11 @@
 # 🎬 Scene 42 — A Film Production Schedule
 
 <p align="center">
-  <img src="docs/images/scene42-banner.png" alt="Scene 42 Film Production Schedule Banner" width="850"/>
-</p>
+<p align="center">
+  <img src="docs/scene42-banner.png"
+       alt="Scene 42 - A Film Production Schedule"
+       width="100%">
+</p></p>
 
 <p align="center">
   **A Database System for Organizing and Managing Film Production Schedules**
