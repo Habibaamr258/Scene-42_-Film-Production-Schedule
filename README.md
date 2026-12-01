@@ -2,7 +2,7 @@
 
 <p align="center">
 <p align="center">
-  <img src="docs/scene42-banner.png"
+  <img src="docs/scene42-banner.png.png"
        alt="Scene 42 - A Film Production Schedule"
        width="100%">
 </p></p>
