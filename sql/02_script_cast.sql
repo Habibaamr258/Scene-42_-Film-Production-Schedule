@@ -1,0 +1,1 @@
+-- Member 2: Creates tables and relationships for scripts, scenes, characters, and cast.
