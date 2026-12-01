@@ -1,0 +1,1 @@
+-- Member 6: Creates the database foundation and prepares the required schema structure.
