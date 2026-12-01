@@ -1,0 +1,1 @@
+-- Member 6: Collects and organizes the team's required SQL queries.
