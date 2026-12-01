@@ -1,0 +1,1 @@
+-- Member 4: Inserts sample data for crew and equipment availability.
