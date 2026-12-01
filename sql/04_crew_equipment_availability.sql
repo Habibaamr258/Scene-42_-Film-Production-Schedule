@@ -1,0 +1,1 @@
+-- Member 4: Creates tables for crew members, equipment, and availability.
