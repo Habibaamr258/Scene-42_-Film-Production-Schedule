@@ -1,0 +1,1 @@
+-- Member 3: Inserts sample data for locations, permits, and shooting schedules.
