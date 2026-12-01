@@ -48,7 +48,7 @@ Scene 42 addresses these challenges by designing a structured database system th
 
 The project applies database design principles to represent real-world film production requirements through a well-organized relational data model.
 
-## 🎯 The Problem
+##  The Problem
 
 Film production requires careful coordination between different departments and resources. Without a centralized and structured system, several problems may occur:
 
@@ -61,7 +61,7 @@ Film production requires careful coordination between different departments and 
 
 The proposed database design aims to address these challenges through structured data organization, relational integrity, and meaningful SQL queries.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 The main objectives of Scene 42 are to:
 
@@ -160,7 +160,7 @@ Test the database using sample data and SQL queries to verify:
 
 ---
 
-## 🧩 Core Database Concepts
+##  Core Database Concepts
 
 The project demonstrates the practical application of several fundamental database concepts:
 
@@ -194,7 +194,7 @@ These rules guide the database structure and help determine the appropriate rela
 
 ---
 
-## 🔍 Key Database Queries
+##  Key Database Queries
 
 The database is designed to support practical questions that may arise during film production.
 
@@ -232,7 +232,7 @@ These queries demonstrate how relational database systems can support production
 
 ---
 
-## 🛠️ Technologies & Tools
+##  Technologies & Tools
 
 The project uses database design and development tools to build, organize, and validate the system.
 
@@ -300,7 +300,7 @@ The repository structure may evolve as the project progresses.
 
 ---
 
-## 📊 Database Diagrams
+## 🏗️ Database Diagrams
 
 Visual database models are used to illustrate the system structure and relationships between its components.
 
@@ -341,7 +341,7 @@ This workflow supports version control, accountability, and coordinated teamwork
 
 ---
 
-## 🔄 Project Workflow
+##  Project Workflow
 
 The project progresses through the following stages:
 
