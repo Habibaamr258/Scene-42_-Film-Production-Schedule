@@ -1,5 +1,5 @@
 /*enter data for location table*/
-INSERT INTO location (name, location_type, address, setting)
+INSERT INTO scene42.location (name, location_type, address, setting)
 VALUES 
 ('Cairo Tower Rooftop', 'rooftop', 'Gezira, Zamalek, Cairo', 'outdoor'),
 ('Nile Corniche Bridge', 'bridge', 'Corniche El Nil, Cairo', 'outdoor'),
@@ -11,7 +11,7 @@ VALUES
 ('Garden City Street', 'street', 'Garden City, Cairo', 'outdoor');
 
 /*enter data for permit table*/
-INSERT INTO permit (location_id, issuing_authority, valid_from, valid_to)
+INSERT INTO scene42.permit (location_id, issuing_authority, valid_from, valid_to)
 VALUES
 (1, 'Cairo Governorate',                   '2026-12-01', '2026-12-31'),  -- Cairo Tower Rooftop (valid)
 (1, 'Cairo Governorate',                   '2026-10-01', '2026-11-15'),  -- Cairo Tower Rooftop (second permit, expired)
@@ -25,14 +25,14 @@ VALUES
 (8, 'Cairo Governorate',                   '2026-12-05', '2026-12-18');  -- Garden City Street (not yet valid)
 
 /*enter data for shooting day table*/
-INSERT INTO shooting_day (shoot_date) VALUES
+INSERT INTO scene42.shooting_day (shoot_date) VALUES
 ('2026-12-10'),('2026-12-11'), ('2026-12-12'), ('2026-12-13'), ('2026-12-14'),
 ('2026-12-15'), ('2026-12-16'), ('2026-12-17'), ('2026-12-18'),
 ('2026-12-19'), ('2026-12-20'), ('2026-12-21'), ('2026-12-22'),
 ('2026-12-23'), ('2026-12-24');
 
 /*enter data for call sheet table*/
-INSERT INTO call_sheet (day_id, call_time, wrap_time)
+INSERT INTO scene42.call_sheet (day_id, call_time, wrap_time)
 VALUES
 (1,  '06:00:00', '18:00:00'),
 (2,  '07:00:00', '19:00:00'),
@@ -46,7 +46,7 @@ VALUES
 (10, '07:00:00', '19:00:00');
 
 /*enter data for location travel*/
-INSERT INTO location_travel (from_location_id, to_location_id, travel_minutes)
+INSERT INTO scene42.location_travel (from_location_id, to_location_id, travel_minutes)
 VALUES
 (6, 1, 45),  -- Studio Misr -> Cairo Tower
 (1, 6, 45),  -- Cairo Tower -> Studio Misr
@@ -60,7 +60,7 @@ VALUES
 (4, 7, 25);  -- Abdeen Palace -> Ramses Station
 
 /*enter data for scene schedule table*/
-INSERT INTO scene_schedule (scene_id, day_id, location_id, part_no, shoot_order)
+INSERT INTO scene42.scene_schedule (scene_id, day_id, location_id, part_no, shoot_order)
 VALUES
 (1,  1,  1, 1, 1),  -- 10 Dec, Cairo Tower
 (2,  1,  1, 1, 2),  -- 10 Dec, Cairo Tower
