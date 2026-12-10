@@ -1,0 +1,81 @@
+Q1 - Required scenes for actor 1 on 2026-12-10
+scene_id scene_number heading full_name shoot_date
+-------- ------------ ------- --------- ----------
+2 2 EXT. CAIRO TOWER - DAY Omar Adel 2026-12-10
+3 3 INT. INVESTIGATION OFFICE - DAY Omar Adel 2026-12-10
+
+Q8a - Cast list per scene
+scene_id scene_number character_name actor_name version_label is_speaking
+-------- ------------ -------------- ---------- ------------- -----------
+1 1 NULL NULL NULL NULL
+2 2 Adam Omar Adel MAIN 1
+2 2 Laila Sara Khaled MAIN 1
+3 3 Adam Omar Adel MAIN 1
+3 3 Karim Ahmed Nabil MAIN 1
+3 3 Mariam Mona Samir MAIN 0
+4 4 Hassan Khaled Amin MAIN 1
+4 4 Karim Ahmed Nabil MAIN 1
+4 4 Laila Sara Khaled MAIN 1
+5 5 Karim Ahmed Nabil MAIN 0
+5 5 Nour Yara Mostafa MAIN 1
+6 6 Adam Omar Adel MAIN 1
+6 6 Mariam Mona Samir MAIN 1
+6 6 Salma Dina Ashraf MAIN 1
+7 7 Adam Karim Hany YOUNG 1
+7 7 Hana Hana Wael MAIN 0
+7 7 Youssef Youssef Ali MAIN 1
+8 8 Dalia Habiba Hassan MAIN 1
+8 8 Laila Sara Khaled MAIN 1
+9 9 Adam Omar Adel MAIN 1
+9 9 Farid Mohamed Tarek MAIN 1
+10 10 Adam Khaled Amin OLD 1
+10 10 Hana Hana Wael MAIN 1
+10 10 Mariam Mona Samir MAIN 1
+11 11 Karim Tarek Magdy DOUBLE 0
+11 11 Mahmoud Mahmoud Fathy MAIN 1
+12 12 Adam Omar Adel MAIN 1
+12 12 Karim Tarek Magdy DOUBLE 0
+12 12 Tarek Tarek Magdy MAIN 1
+13 13 Adam Omar Adel MAIN 1
+13 13 Karim Ahmed Nabil MAIN 1
+13 13 Laila Sara Khaled MAIN 1
+13 13 Rania Rania Amr MAIN 0
+13 13 Salma Dina Ashraf MAIN 1
+14 14 Farid Mohamed Tarek MAIN 1
+14 14 Hassan Khaled Amin MAIN 1
+14 14 Mahmoud Mahmoud Fathy MAIN 1
+15 15 Nour Yara Mostafa MAIN 1
+15 15 Omar Karim Hany MAIN 1
+16 16 Dalia Habiba Hassan MAIN 1
+16 16 Laila Sara Khaled MAIN 1
+16 16 Rania Rania Amr MAIN 1
+17 17 Adam Omar Adel MAIN 1
+17 17 Tarek Tarek Magdy MAIN 1
+18 18 Farid Mohamed Tarek MAIN 1
+18 18 Karim Ahmed Nabil MAIN 1
+18 18 Mahmoud Mahmoud Fathy MAIN 1
+19 19 Adam Omar Adel MAIN 1
+19 19 Mariam Mona Samir MAIN 1
+20 20 NULL NULL NULL NULL
+
+Q8b - Actor ranking by scheduled shooting days
+actor_rank actor_id full_name shooting_days
+---------- -------- --------- -------------
+1 1 Omar Adel 7
+2 2 Sara Khaled 6
+3 3 Ahmed Nabil 4
+4 4 Mona Samir 3
+4 5 Khaled Amin 3
+4 7 Dina Ashraf 3
+4 14 Rania Amr 3
+4 15 Tarek Magdy 3
+5 9 Habiba Hassan 2
+5 10 Mohamed Tarek 2
+5 12 Hana Wael 2
+5 13 Mahmoud Fathy 2
+6 6 Yara Mostafa 1
+6 8 Youssef Ali 1
+6 11 Karim Hany 1
+7 16 Reserve Actor 0
+7 17 Omar Adel 0
+

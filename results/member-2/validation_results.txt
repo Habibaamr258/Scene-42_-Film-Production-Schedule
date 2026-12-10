@@ -1,0 +1,9 @@
+V1 - Characters without cast assignments (expected: zero rows)
+character_id script_id character_name
+------------ --------- --------------
+
+V2 - Cross-script casting mismatches (expected: zero rows)
+scene_id scene_script_id character_id character_script_id cast_assignment_id
+-------- --------------- ------------ ------------------- ------------------
+
+PASS - Both Member 2 business-rule checks returned zero violations.

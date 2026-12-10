@@ -1,0 +1,5 @@
+run_at database_name engine_version
+------ ------------- --------------
+2026-12-11 00:14:21.1844787 Scene42_M2_BuildTest 16.0.1230.4
+
+(1 row affected)

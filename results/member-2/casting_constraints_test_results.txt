@@ -1,0 +1,15 @@
+T06 PASS: Actor can play multiple characters
+T07 PASS: Character can have multiple actors
+T08 PASS: Duplicate actor name allowed
+T09 PASS: Duplicate character rejected
+T10 PASS: Duplicate casting rejected
+T11 PASS: Invalid version rejected
+T12 PASS: Invalid actor rejected
+T13 PASS: Invalid casting rejected
+T14 PASS: Duplicate appearance rejected
+T15 PASS: Invalid character rejected
+passed_tests failed_tests total_tests
+------------ ------------ -----------
+10 0 10
+
+Test data rolled back.

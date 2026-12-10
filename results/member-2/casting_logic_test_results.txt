@@ -1,0 +1,14 @@
+scene_number character_name actor_name version_label is_speaking
+------------ -------------- ---------- ------------- -----------
+42 Adam Omar YOUNG 1
+43 Adam Ahmed OLD 1
+
+OLD DESIGN - Incorrect casting path
+scene_number character_name actor_name version_label
+------------ -------------- ---------- -------------
+42 Adam Ahmed OLD
+42 Adam Omar YOUNG
+43 Adam Ahmed OLD
+43 Adam Omar YOUNG
+
+Casting test completed and rolled back.

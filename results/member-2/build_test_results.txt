@@ -1,0 +1,8 @@
+run_at database_name engine_version
+------ ------------- --------------
+2026-12-11 00:03:51.4422600 Scene42_M2_BuildTest 16.0.1230.4
+
+PASS: All six Member 2 tables created.
+PASS: All six foreign keys created.
+PASS: Original table set restored.
+PASS: Isolated build test completed.
