@@ -1,0 +1,35 @@
+run_at database_name engine_version
+------ ------------- --------------
+2026-12-11 11:04:25.0294626 Scene42_M4_Test 16.0.1230.4
+
+M4-T01 PASS: Duplicate role rejected.
+M4-T02 PASS: Blank crew name rejected.
+M4-T03 PASS: Blank asset tag rejected.
+M4-T04 PASS: Invalid category rejected.
+M4-T05 PASS: Duplicate assignment rejected.
+M4-T06 PASS: Invalid crew FK rejected.
+M4-T07 PASS: Invalid schedule FK rejected.
+M4-T08 PASS: Invalid role FK rejected.
+M4-T09 PASS: Duplicate equipment booking rejected.
+M4-T10 PASS: Invalid equipment FK rejected.
+M4-T11 PASS: Invalid booking schedule FK rejected.
+M4-T12 PASS: Invalid actor dates rejected.
+M4-T13 PASS: Invalid crew dates rejected.
+M4-T14 PASS: Duplicate actor period rejected.
+M4-T15 PASS: Duplicate crew period rejected.
+M4-T16 PASS: Invalid actor FK rejected.
+M4-T17 PASS: Invalid crew availability FK rejected.
+M4-T18 PASS: duplicate names retained.
+M4-T19 PASS: multiple roles retained.
+M4-T20 PASS: Q4 baseline.
+M4-T21 PASS: fully blocked scene.
+M4-T22 PASS: Q6 baseline and role deduplication.
+M4-T23 PASS: missing travel classified.
+M4-T24 PASS: validation count 14.
+M4-T25 PASS: validation count 12.
+M4-T26 PASS: validation count 8.
+M4-T27 PASS: overlapping periods accepted.
+M4-T28 PASS: rollback restored fixture counts and travel row.
+passed_tests failed_tests total_tests
+------------ ------------ -----------
+28 0 28
