@@ -1,0 +1,11 @@
+T01 PASS (rejected)
+T02 PASS (rejected)
+T03 PASS (rejected)
+T04 PASS (rejected)
+T05 PASS (rejected)
+T06 PASS (accepted)
+T07 PASS
+T08 PASS
+T09 PASS
+T10 PASS
+Passed: 10  Failed: 0
