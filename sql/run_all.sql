@@ -1,14 +1,9 @@
-﻿-- =============================================
+-- =============================================
 -- Scene 42 - Main execution file (Member 6)
 -- Run from the REPOSITORY ROOT with sqlcmd (see README, "How to build"):
 --   sqlcmd -S .\SQLEXPRESS -E -d Scene42 -i sql\run_all.sql
 -- Each file is followed by GO so every script runs as its own batch.
 -- =============================================
-IF DB_ID('Scene42') IS NULL CREATE DATABASE Scene42;   -- لو الداتابيز مش موجودة، اعملها
-GO
-USE Scene42;                                            -- ادخلي جواها
-GO
-
 :on error exit
 
 PRINT '== Step 1: schema + clean slate';
