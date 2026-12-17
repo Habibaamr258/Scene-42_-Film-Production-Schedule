@@ -2,12 +2,13 @@
 -- Project: Scene 42 - Film Production Schedule
 -- Member 6: Sample Data Loading
 -- ==========================================
-
--- Load sample data in dependency order.
--- The actual INSERT scripts will be provided
--- by Members 2, 3, 4 and 5.
-
--- 1. Script and Cast data
--- 2. Locations and Schedule data
--- 3. Crew and Equipment data
--- 4. Continuity data
+-- Load order matters: M4 data checks the exact IDs created by M2/M3 data,
+-- and M5 data needs scenes 1-20. Every file gets its own batch (GO).
+:r data\script_cast_data.sql
+GO
+:r data\locations_schedule_data.sql
+GO
+:r data\crew_equipment_data.sql
+GO
+:r data\continuity_data.sql
+GO
