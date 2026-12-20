@@ -1,0 +1,12 @@
+1) UNIQUE: second shooting day with an existing date
+   REJECTED: Violation of UNIQUE KEY constraint 'UQ__shooting__91428B9F20025CAA'. Cannot insert duplicate key in object 'scene42.shooting_day'. The duplicate key value is (2026-12-10).
+2) CHECK: call_time after wrap_time (day 12 has no call sheet yet)
+   REJECTED: The INSERT statement conflicted with the CHECK constraint "CK__call_sheet__214BF109". The conflict occurred in database "Scene42", table "scene42.call_sheet".
+3) FOREIGN KEY: schedule a scene that does not exist (scene 999)
+   REJECTED: The INSERT statement conflicted with the FOREIGN KEY constraint "FK__scene_sch__scene__2DB1C7EE". The conflict occurred in database "Scene42", table "scene42.scene", column 'scene_id'.
+4) CHECK: permit that ends before it starts
+   REJECTED: The INSERT statement conflicted with the CHECK constraint "CK__permit__19AACF41". The conflict occurred in database "Scene42", table "scene42.permit".
+5) UNIQUE: book the same equipment twice for the same scene part
+   REJECTED: Violation of UNIQUE KEY constraint 'uq_equipment_booking_equipment_schedule'. Cannot insert duplicate key in object 'scene42.equipment_booking'. The duplicate key value is (1, 4).
+--- Deliberately NOT blocked (team decision Q05): scheduling at a location whose permit is expired.
+--- It is accepted and reported by Q2 instead.

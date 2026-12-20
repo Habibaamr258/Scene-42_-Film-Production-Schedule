@@ -1,0 +1,19 @@
+Member 4 post-audit checks | actual SQL Server production scripts
+[('2026-12-11T12:58:13.3986223', 'Scene42_M4_Test', '16.0.1230.4')]
+PASS: A01 baseline 19 table counts / 319 records
+PASS: A02 actual Q4 baseline
+PASS: A03 actual Q6 baseline
+PASS: A04 NULL actual Q4 guard
+PASS: A05 unknown actor actual Q4 guard
+PASS: A06 reversed dates actual Q4 guard
+PASS: A07 duplicate-name actor independent
+PASS: A08 actual validation 14/12/8
+PASS: A09 NULL reasons and out-of-range overlaps
+PASS: A10 NOT NULL rejected
+PASS: A11 actual Q6 missing directional travel
+PASS: A12 actual V-BR07 same-scene reuse
+PASS: A13 actual Q6 same-scene reuse
+PASS: A14 actual DDL rerun rejected
+PASS: A15 actual loader rerun rejected
+PASS: A16 restored counts and production outputs
+16 passed, 0 failed. Identity counters may advance; counts and query results are not full database equivalence.

@@ -1,0 +1,10 @@
+Member 4 sample data loaded successfully.
+table_name total
+---------- -----
+crew_role 10
+crew_member 15
+crew_assignment 30
+equipment 15
+equipment_booking 30
+actor_availability 15
+crew_availability 15

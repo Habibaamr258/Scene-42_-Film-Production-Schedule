@@ -1,0 +1,17 @@
+run_at database_name engine_version
+------ ------------- --------------
+2026-12-11 00:08:57.2948231 Scene42_M2_BuildTest 16.0.1230.4
+
+T18 PASS: Both zero-day actors detected.
+T19 PASS: Duplicate actor names handled.
+T20 PASS: Scene 13 spans two shooting days.
+T21 PASS: Actor 1 has seven shooting days.
+T22 PASS: Actor 15 has three distinct days.
+T23 PASS: Four unscheduled scenes.
+T24 PASS: Two scenes without cast.
+T25 PASS: All 119 Member 2 records verified.
+passed_tests failed_tests total_tests
+------------ ------------ -----------
+8 0 8
+
+ALL REGRESSION TESTS PASSED.

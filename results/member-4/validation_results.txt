@@ -1,0 +1,49 @@
+run_at database_name engine_version
+------ ------------- --------------
+2026-12-11 10:55:02.8074923 Scene42_M4_Test 16.0.1230.4
+
+V-ACT - Scheduled actor absences
+actor_id full_name schedule_id scene_number shoot_date
+-------- --------- ----------- ------------ ----------
+1 Omar Adel 14 13 2026-12-17
+1 Omar Adel 16 17 2026-12-19
+2 Sara Khaled 2 2 2026-12-10
+2 Sara Khaled 4 4 2026-12-11
+3 Ahmed Nabil 4 4 2026-12-11
+3 Ahmed Nabil 5 5 2026-12-11
+4 Mona Samir 3 3 2026-12-10
+4 Mona Samir 6 6 2026-12-12
+5 Khaled Amin 10 10 2026-12-14
+7 Dina Ashraf 6 6 2026-12-12
+10 Mohamed Tarek 9 9 2026-12-13
+14 Rania Amr 15 16 2026-12-18
+15 Tarek Magdy 11 11 2026-12-14
+15 Tarek Magdy 12 12 2026-12-15
+
+V-CREW - Scheduled crew absences
+crew_member_id full_name schedule_id scene_number shoot_date
+-------------- --------- ----------- ------------ ----------
+3 Tamer Salah 2 2 2026-12-10
+5 Walid Zaki 4 4 2026-12-11
+8 Heba Sherif 6 6 2026-12-12
+9 Samer Lotfy 8 8 2026-12-13
+9 Samer Lotfy 9 9 2026-12-13
+10 Dalia Reda 14 13 2026-12-17
+11 Ibrahim Naguib 15 16 2026-12-18
+11 Ibrahim Naguib 16 17 2026-12-19
+12 Mai Gamal 17 14 2026-12-20
+13 Yehia Sobhy 7 7 2026-12-12
+14 Lamia Fouad 10 10 2026-12-14
+14 Lamia Fouad 11 11 2026-12-14
+
+V-BR07 - Literal daily equipment policy (approval pending)
+equipment_id asset_tag shoot_date distinct_scenes
+------------ --------- ---------- ---------------
+1 CAM-A01 2026-12-11 2
+4 LGT-01 2026-12-10 2
+5 LGT-02 2026-12-12 2
+6 SND-01 2026-12-11 2
+8 GRP-01 2026-12-13 2
+11 VEH-02 2026-12-10 2
+12 VEH-03 2026-12-14 2
+14 OTH-01 2026-12-12 2

@@ -1,0 +1,9 @@
+['2026-12-11T13:08:37.5811305|Scene42_M4_GuardTest_0740b798547a|16.0.1230.4']
+PASS: A17 missing upstream dependency rejected
+PASS: A18 upstream baseline
+PASS: A19 DDL failure rolled back all M4 tables
+PASS: A20 clean DDL retry
+PASS: A21 upstream contract mismatch rejected
+PASS: A22 loader failure rolled back inserted rows
+PASS: A23 clean loader retry
+7 passed, 0 failed. Disposable database retained: Scene42_M4_GuardTest_0740b798547a

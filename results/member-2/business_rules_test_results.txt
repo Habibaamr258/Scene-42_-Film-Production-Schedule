@@ -1,0 +1,17 @@
+T16 - Uncast character validation
+character_id character_name
+------------ --------------
+4 Uncast Character
+
+T16 PASS: Uncast character detected
+T17 - Script consistency validation
+scene_number scene_script character_name character_script
+------------ ------------ -------------- ----------------
+42 4 Foreign Character 5
+
+T17 PASS: Script mismatch detected
+passed_tests failed_tests total_tests
+------------ ------------ -----------
+2 0 2
+
+Business rule test data rolled back.

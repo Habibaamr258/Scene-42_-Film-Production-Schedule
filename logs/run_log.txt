@@ -1,0 +1,177 @@
+============================================ 
+Run started: 17-Dec-26  1:44:04.47 
+Server: .\SQLEXPRESS   Database: Scene42 
+Folder: C:\Users\user\Downloads\scene42_integrated (1) 
+                                                                                                                                
+--------------------------------------------------------------------------------------------------------------------------------
+DESKTOP-SQ2U05Q\SQLEXPRESS                                                                                                      
+
+(1 rows affected)
+[OK]     Connect to server .\SQLEXPRESS 
+[OK]     Create database Scene42 if missing 
+[OK]     Full build - see logs\build_output.txt 
+[OK]     Q1 and Q8 saved to outputs\actual_Q1_Q8_cast.txt 
+[OK]     Q2 Q5 Q7 saved to outputs\actual_Q2_Q5_Q7_locations.txt 
+[OK]     Q3 saved to outputs\actual_Q3_continuity.txt 
+[OK]     Q4 and Q6 saved to outputs\actual_Q4_Q6_crew_equipment.txt 
+[OK]     Q9 saved to outputs\actual_Q9_call_sheet.txt 
+[OK]     Constraint demo saved to outputs\actual_constraint_demo.txt 
+Summary: tables=21 scenes=20 schedule_rows=17                              
+RESULT: ALL STEPS OK 
+ 
+============================================ 
+Run started: 17-Dec-26  2:27:26.36 
+Server: .\SQLEXPRESS   Database: Scene42 
+Folder: C:\Users\user\Downloads\scene42_integrated (1) 
+                                                                                                                                
+--------------------------------------------------------------------------------------------------------------------------------
+DESKTOP-SQ2U05Q\SQLEXPRESS                                                                                                      
+
+(1 rows affected)
+[OK]     Connect to server .\SQLEXPRESS 
+[OK]     Create database Scene42 if missing 
+[OK]     Full build - see logs\build_output.txt 
+[OK]     Q1 and Q8 saved to outputs\actual_Q1_Q8_cast.txt 
+[OK]     Q2 Q5 Q7 saved to outputs\actual_Q2_Q5_Q7_locations.txt 
+[OK]     Q3 saved to outputs\actual_Q3_continuity.txt 
+[OK]     Q4 and Q6 saved to outputs\actual_Q4_Q6_crew_equipment.txt 
+[OK]     Q9 saved to outputs\actual_Q9_call_sheet.txt 
+[OK]     Constraint demo saved to outputs\actual_constraint_demo.txt 
+Summary: tables=21 scenes=20 schedule_rows=17                              
+RESULT: ALL STEPS OK 
+ 
+============================================ 
+Run started: 17-Dec-26  3:02:06.26 
+Server: .\SQLEXPRESS   Database: Scene42 
+Folder: C:\Users\user\Downloads\Scene-42_-Film-Production-Schedule 
+                                                                                                                                
+--------------------------------------------------------------------------------------------------------------------------------
+DESKTOP-SQ2U05Q\SQLEXPRESS                                                                                                      
+
+(1 rows affected)
+[OK]     Connect to server .\SQLEXPRESS 
+[OK]     Create database Scene42 if missing 
+[OK]     Full build - see logs\build_output.txt 
+[OK]     Q1 and Q8 saved to outputs\actual_Q1_Q8_cast.txt 
+[OK]     Q2 Q5 Q7 saved to outputs\actual_Q2_Q5_Q7_locations.txt 
+[OK]     Q3 saved to outputs\actual_Q3_continuity.txt 
+[OK]     Q4 and Q6 saved to outputs\actual_Q4_Q6_crew_equipment.txt 
+[OK]     Q9 saved to outputs\actual_Q9_call_sheet.txt 
+[OK]     Constraint demo saved to outputs\actual_constraint_demo.txt 
+Summary: tables=21 scenes=20 schedule_rows=17                              
+RESULT: ALL STEPS OK 
+ 
+============================================ 
+Run started: Sun 12/20/2026  6:50:17.88 
+Server: .\SQLEXPRESS   Database: Scene42 
+Sqlcmd: Error: Microsoft ODBC Driver 17 for SQL Server : SQL Server Network Interfaces: Error Locating Server/Instance Specified [xFFFFFFFF]. .
+Sqlcmd: Error: Microsoft ODBC Driver 17 for SQL Server : Login timeout expired.
+Sqlcmd: Error: Microsoft ODBC Driver 17 for SQL Server : A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online..
+[FAILED] Create database Scene42 (if missing
+[OK]     Create database Scene42 (if missing) 
+RESULT: FAILED - open logs\build_output.txt and send me the first error. 
+ 
+============================================ 
+Run started: Sun 12/20/2026  6:50:42.79 
+Server: .\SQLEXPRESS   Database: Scene42 
+Sqlcmd: Error: Microsoft ODBC Driver 17 for SQL Server : SQL Server Network Interfaces: Error Locating Server/Instance Specified [xFFFFFFFF]. .
+Sqlcmd: Error: Microsoft ODBC Driver 17 for SQL Server : Login timeout expired.
+Sqlcmd: Error: Microsoft ODBC Driver 17 for SQL Server : A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online..
+[FAILED] Create database Scene42 (if missing
+[OK]     Create database Scene42 (if missing) 
+RESULT: FAILED - open logs\build_output.txt and send me the first error. 
+ 
+============================================ 
+Run started: Sun 12/20/2026  6:53:06.46 
+Server: .\SQLEXPRESS   Database: Scene42 
+Folder: H:\project information modeling\Scene-42_-Film-Production-Schedule-main 
+Sqlcmd: Error: Microsoft ODBC Driver 17 for SQL Server : SQL Server Network Interfaces: Error Locating Server/Instance Specified [xFFFFFFFF]. .
+Sqlcmd: Error: Microsoft ODBC Driver 17 for SQL Server : Login timeout expired.
+Sqlcmd: Error: Microsoft ODBC Driver 17 for SQL Server : A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online..
+[FAILED] Connect to server .\SQLEXPRESS 
+RESULT: FAILED 
+ 
+============================================ 
+Run started: Sun 12/20/2026  6:54:20.88 
+Server: .   Database: Scene42 
+Folder: H:\project information modeling\Scene-42_-Film-Production-Schedule-main 
+                                                                                                                                
+--------------------------------------------------------------------------------------------------------------------------------
+DESKTOP-IMJRL7Q                                                                                                                 
+
+(1 rows affected)
+[OK]     Connect to server . 
+[OK]     Create database Scene42 if missing 
+[OK]     Full build - see logs\build_output.txt 
+[OK]     Q1 and Q8 saved to outputs\actual_Q1_Q8_cast.txt 
+[OK]     Q2 Q5 Q7 saved to outputs\actual_Q2_Q5_Q7_locations.txt 
+[OK]     Q3 saved to outputs\actual_Q3_continuity.txt 
+[OK]     Q4 and Q6 saved to outputs\actual_Q4_Q6_crew_equipment.txt 
+[OK]     Q9 saved to outputs\actual_Q9_call_sheet.txt 
+[OK]     Constraint demo saved to outputs\actual_constraint_demo.txt 
+Summary: tables=21 scenes=20 schedule_rows=17                              
+RESULT: ALL STEPS OK 
+ 
+============================================ 
+Run started: Sun 12/20/2026  6:55:23.28 
+Server: .   Database: Scene42 
+Folder: H:\project information modeling\Scene-42_-Film-Production-Schedule-main 
+                                                                                                                                
+--------------------------------------------------------------------------------------------------------------------------------
+DESKTOP-IMJRL7Q                                                                                                                 
+
+(1 rows affected)
+[OK]     Connect to server . 
+[OK]     Create database Scene42 if missing 
+[OK]     Full build - see logs\build_output.txt 
+[OK]     Q1 and Q8 saved to outputs\actual_Q1_Q8_cast.txt 
+[OK]     Q2 Q5 Q7 saved to outputs\actual_Q2_Q5_Q7_locations.txt 
+[OK]     Q3 saved to outputs\actual_Q3_continuity.txt 
+[OK]     Q4 and Q6 saved to outputs\actual_Q4_Q6_crew_equipment.txt 
+[OK]     Q9 saved to outputs\actual_Q9_call_sheet.txt 
+[OK]     Constraint demo saved to outputs\actual_constraint_demo.txt 
+Summary: tables=21 scenes=20 schedule_rows=17                              
+RESULT: ALL STEPS OK 
+ 
+============================================ 
+Run started: Sun 12/20/2026  7:49:58.62 
+Server: .   Database: Scene42 
+Folder: H:\project information modeling\Scene-42_-Film-Production-Schedule-main 
+                                                                                                                                
+--------------------------------------------------------------------------------------------------------------------------------
+DESKTOP-IMJRL7Q                                                                                                                 
+
+(1 rows affected)
+[OK]     Connect to server . 
+[OK]     Create database Scene42 if missing 
+[OK]     Full build - see logs\build_output.txt 
+[OK]     Q1 and Q8 saved to outputs\actual_Q1_Q8_cast.txt 
+[OK]     Q2 Q5 Q7 saved to outputs\actual_Q2_Q5_Q7_locations.txt 
+[OK]     Q3 saved to outputs\actual_Q3_continuity.txt 
+[OK]     Q4 and Q6 saved to outputs\actual_Q4_Q6_crew_equipment.txt 
+[OK]     Q9 saved to outputs\actual_Q9_call_sheet.txt 
+[OK]     Constraint demo saved to outputs\actual_constraint_demo.txt 
+Summary: tables=21 scenes=20 schedule_rows=17                              
+RESULT: ALL STEPS OK 
+ 
+============================================ 
+Run started: Sun 12/20/2026  8:18:41.70 
+Server: .   Database: Scene42 
+Folder: H:\project information modeling\Scene-42_-Film-Production-Schedule-main 
+                                                                                                                                
+--------------------------------------------------------------------------------------------------------------------------------
+DESKTOP-IMJRL7Q                                                                                                                 
+
+(1 rows affected)
+[OK]     Connect to server . 
+[OK]     Create database Scene42 if missing 
+[OK]     Full build - see logs\build_output.txt 
+[OK]     Q1 and Q8 saved to outputs\actual_Q1_Q8_cast.txt 
+[OK]     Q2 Q5 Q7 saved to outputs\actual_Q2_Q5_Q7_locations.txt 
+[OK]     Q3 saved to outputs\actual_Q3_continuity.txt 
+[OK]     Q4 and Q6 saved to outputs\actual_Q4_Q6_crew_equipment.txt 
+[OK]     Q9 saved to outputs\actual_Q9_call_sheet.txt 
+[OK]     Constraint demo saved to outputs\actual_constraint_demo.txt 
+Summary: tables=21 scenes=20 schedule_rows=17                              
+RESULT: ALL STEPS OK 
+ 

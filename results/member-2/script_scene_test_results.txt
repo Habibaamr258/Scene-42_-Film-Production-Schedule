@@ -1,0 +1,10 @@
+T01 PASS: Invalid foreign key rejected
+T02 PASS: Negative duration rejected
+T03 PASS: Invalid setting rejected
+T04 PASS: Duplicate script rejected
+T05 PASS: Duplicate scene rejected
+passed_tests failed_tests total_tests
+------------ ------------ -----------
+5 0 5
+
+Test data rolled back.

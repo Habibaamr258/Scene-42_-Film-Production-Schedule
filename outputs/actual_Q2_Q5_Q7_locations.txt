@@ -1,0 +1,42 @@
+location_name                                                                                        shoot_date       permit_expired_on
+---------------------------------------------------------------------------------------------------- ---------------- -----------------
+Garden City Street                                                                                         2026-12-19        2026-12-18
+Garden City Street                                                                                         2026-12-20        2026-12-18
+Garden City Street                                                                                         2026-12-21        2026-12-18
+Garden City Street                                                                                         2026-12-22        2026-12-18
+Garden City Street                                                                                         2026-12-23        2026-12-18
+Garden City Street                                                                                         2026-12-24        2026-12-18
+
+(6 rows affected)
+name                                                                                                 shoot_date       scene_id    part_no
+---------------------------------------------------------------------------------------------------- ---------------- ----------- -------
+Garden City Street                                                                                         2026-12-19          17       1
+Abdeen Palace                                                                                              2026-12-20          14       1
+
+(2 rows affected)
+scene_id   
+-----------
+         15
+         18
+         19
+         20
+
+(4 rows affected)
+name                                                                                                 shoot_date       scenes_count
+---------------------------------------------------------------------------------------------------- ---------------- ------------
+Cairo Tower Rooftop                                                                                        2026-12-10            2
+Studio Misr                                                                                                2026-12-10            1
+Studio Misr                                                                                                2026-12-11            2
+Maadi Villa                                                                                                2026-12-12            2
+Cairo Tower Rooftop                                                                                        2026-12-13            1
+Nile Corniche Bridge                                                                                       2026-12-13            1
+Giza Desert Road                                                                                           2026-12-14            1
+Studio Misr                                                                                                2026-12-14            1
+Giza Desert Road                                                                                           2026-12-15            1
+Maadi Villa                                                                                                2026-12-16            1
+Maadi Villa                                                                                                2026-12-17            1
+Garden City Street                                                                                         2026-12-18            1
+Garden City Street                                                                                         2026-12-19            1
+Abdeen Palace                                                                                              2026-12-20            1
+
+(14 rows affected)

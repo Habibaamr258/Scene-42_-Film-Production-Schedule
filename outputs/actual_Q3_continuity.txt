@@ -1,0 +1,19 @@
+item_id     item_name                                                                                                                shooting_days scene_count
+----------- ------------------------------------------------------------------------------------------------------------------------ ------------- -----------
+          1 Wristwatch                                                                                                                           3           3
+          9 Case file                                                                                                                            3           3
+         15 Wedding ring                                                                                                                         3           4
+         17 Glass                                                                                                                                3           2
+          4 Notebook                                                                                                                             2           1
+          7 Phone                                                                                                                                2           2
+         10 Reading glasses                                                                                                                      2           2
+         14 Old photograph                                                                                                                       2           2
+
+(8 rows affected)
+item_id     item_name                                                                                                                shooting_days scene_count
+----------- ------------------------------------------------------------------------------------------------------------------------ ------------- -----------
+          3 Jacket                                                                                                                               3           3
+          8 Red scarf                                                                                                                            3           2
+         13 Dark suit                                                                                                                            3           3
+
+(3 rows affected)

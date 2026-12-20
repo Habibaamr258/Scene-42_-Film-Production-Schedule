@@ -1,0 +1,12 @@
+run_at database_name engine_version
+------ ------------- --------------
+2026-12-11 00:10:45.9148322 Scene42_M2_BuildTest 16.0.1230.4
+
+T26 PASS: Invalid time_of_day rejected.
+T27 PASS: Failed transaction restored data.
+T28 PASS: Baseline row counts restored.
+passed_tests failed_tests total_tests
+------------ ------------ -----------
+3 0 3
+
+ALL RECOVERY TESTS PASSED.
